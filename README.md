@@ -20,7 +20,7 @@
 - 🤖 Building AI features with LLMs and LangChain, wrapped in real product code: auth, APIs, databases, deployment
 - ☁️ Comfortable owning delivery end to end: Docker, AWS EC2, GitHub Actions CI/CD
 - 🎯 Growing toward a principal architect role through fullstack, DevOps and cloud work
-- 🔭 Currently building: [College LMS portal](https://github.com/guptaakash67/Ytiet) and AI-driven products
+- 🔭 Currently building: [GyanSetu](https://github.com/guptaakash67/GyanSetuAi), an AI-powered wisdom platform, and a [College LMS portal](https://github.com/guptaakash67/Ytiet)
 
 ## Tech Stack
 
@@ -40,7 +40,7 @@
 
 | Project | What it is | Highlights |
 |---|---|---|
-| **[GyanSetu](https://akashportfolioo.vercel.app/)** | Multi-faith spiritual wisdom platform with an AI chat experience | React + Vite frontend, FastAPI backend, LangChain with Groq Llama, OTP auth on Neon PostgreSQL and Upstash Redis, deployed on Vercel and Railway |
+| **[GyanSetu](https://github.com/guptaakash67/GyanSetuAi)** | Multi-faith spiritual wisdom platform with an AI chat experience | React + Vite frontend, FastAPI backend, LangChain with Groq Llama, OTP auth on Neon PostgreSQL and Upstash Redis, deployed on Vercel and Railway |
 | **[College LMS Portal](https://github.com/guptaakash67/Ytiet)** (Sponsor) | Learning management portal for a college | Client-sponsored fullstack build |
 | **[RisingSun-FA](https://akashportfolioo.vercel.app/)** (Sponsor) | Website for a football academy | Client-sponsored, production site |
 | **[SecularAI](https://akashportfolioo.vercel.app/)** | Multi-faith AI chatbot | TypeScript React frontend, Python/FastAPI backend |
